@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OBLIC Cosmetics — Luxury Austrian Skincare</title>
+  <meta name="description" content="OBLIC Cosmetics — Premium Austrian luxury skincare." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <div class="marquee-inner">
+    <span>✦ Free shipping on orders over $75 &nbsp;·&nbsp; New: Alpine Collection 2026 &nbsp;·&nbsp; Complimentary gift wrapping &nbsp;·&nbsp; Vegan &amp; Cruelty-Free &nbsp;·&nbsp; Made in Austria 🇦🇹 &nbsp;·&nbsp; Free shipping on orders over $75 &nbsp;·&nbsp; New: Alpine Collection 2026 &nbsp;·&nbsp; Complimentary gift wrapping &nbsp;·&nbsp; Vegan &amp; Cruelty-Free &nbsp;·&nbsp; Made in Austria 🇦🇹 ✦</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="header-inner">
+    <a href="#" class="logo logo-svg-wrap" aria-label="Oblic Cosmetics">
+      <svg class="logo-svg" viewBox="0 0 280 62" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Gold leaf emblem -->
+        <path d="M10,48 C1,36 1,14 15,6 C20,3 25,4 27,8 C18,14 13,26 15,38 C17,43 19,47 23,49 Z" fill="#b8935a" opacity="0.9"/>
+        <path d="M24,50 C29,55 38,55 40,48 C35,48 30,46 28,43 Z" fill="#b8935a" opacity="0.8"/>
+        <path d="M27,8 C32,2 41,2 46,9 C43,14 38,17 33,17 C30,15 28,12 27,8 Z" fill="#b8935a" opacity="0.65"/>
+        <path d="M20,10 C23,4 32,3 37,8 C42,13 41,23 39,30 C36,35 33,39 30,42 C27,44 25,46 23,48 C20,44 18,38 17,31 C16,24 17,16 20,10 Z" fill="#b8935a"/>
+        <path d="M22,13 C24,8 31,7 35,11 C39,15 38,24 36,30 C33,35 31,38 28,41 C26,38 23,32 22,26 C21,21 21,17 22,13 Z" fill="#faf8f4"/>
+        <circle cx="30" cy="21" r="1.6" fill="#b8935a"/>
+        <!-- Brand name – bigger, bolder -->
+        <text x="58" y="34" font-family="Cormorant Garamond, Georgia, serif" font-size="34" font-weight="500" font-style="italic" letter-spacing="1.5" fill="#1a1612">Oblic</text>
+        <!-- Gold line -->
+        <line x1="58" y1="40" x2="272" y2="40" stroke="#b8935a" stroke-width="0.6"/>
+        <!-- Subtitle -->
+        <text x="59" y="52" font-family="Jost, sans-serif" font-size="7.5" font-weight="300" letter-spacing="7" fill="#7a7268">C O S M E T I C S</text>
+      </svg>
+    </a>
+    <nav class="main-nav">
+      <a href="#collections">Collections</a>
+      <a href="#products">Shop</a>
+      <a href="#blog">Journal</a>
+      <a href="#body">Wellness</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-icons">
+      <button class="icon-btn" aria-label="Search" id="searchBtn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Account" id="accountBtn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <button class="icon-btn cart-icon-btn" id="cartBtn" aria-label="Cart">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartCount"></span>
+      </button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose">×</button>
+  <a href="#collections" class="mobile-link">Collections</a>
+  <a href="#products" class="mobile-link">Shop</a>
+  <a href="#blog" class="mobile-link">Journal</a>
+  <a href="#body" class="mobile-link">Wellness</a>
+  <a href="#about" class="mobile-link">Our Story</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+  <div style="border-top:1px solid rgba(0,0,0,0.08);margin:12px 0;"></div>
+  <a href="#" class="mobile-link" id="mobileLoginBtn" style="font-size:15px;color:var(--gold)">Login / Sign Up</a>
+</nav>
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+  <div class="slide active" id="slide0">
+    <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1600&q=85&auto=format&fit=crop')"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <div class="slide-tag">New Alpine Collection 2026</div>
+      <h1 class="slide-title">Your Skin Deserves<br>Pure Luxury</h1>
+      <p class="slide-desc">Formulated with 98% natural alpine botanicals — each Oblic product is a ritual of care, science, and timeless beauty.</p>
+      <div class="slide-btns">
+        <a href="#products" class="btn-primary">Explore Collection <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="#about" class="btn-ghost">Our Story</a>
+      </div>
+    </div>
+  </div>
+  <div class="slide" id="slide1">
+    <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=1600&q=85&auto=format&fit=crop')"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <div class="slide-tag">Botanical Infusions</div>
+      <h1 class="slide-title">Glow From<br>Within, Naturally</h1>
+      <p class="slide-desc">Oblic serums and crèmes harness centuries of botanical wisdom — delivering visible results without harmful chemicals.</p>
+      <div class="slide-btns">
+        <a href="#products" class="btn-primary">Shop Skincare <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="#collections" class="btn-ghost">View All</a>
+      </div>
+    </div>
+  </div>
+  <div class="slide" id="slide2">
+    <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=1600&q=85&auto=format&fit=crop')"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <div class="slide-tag">Limited Edition</div>
+      <h1 class="slide-title">Skincare That<br>Transforms</h1>
+      <p class="slide-desc">Twelve powerful active ingredients working in harmony — for radiant, youthful skin that feels as good as it looks.</p>
+      <div class="slide-btns">
+        <a href="#products" class="btn-primary">Shop Now <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="#about" class="btn-ghost">Learn More</a>
+      </div>
+    </div>
+  </div>
+  <button class="hero-nav hero-prev"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <button class="hero-nav hero-next"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg></button>
+  <div class="hero-dots"><button class="dot active"></button><button class="dot"></button><button class="dot"></button></div>
+  <div class="hero-scroll-hint"><div class="scroll-bar"></div><span>Scroll</span></div>
+</section>
+
+<!-- MARQUEE STRIP -->
+<div class="strip-marquee">
+  <div class="strip-track">
+    <span>✦ Free from Parabens</span><span>✦ Alpine Botanicals</span><span>✦ Dermatologist Tested</span><span>✦ Cruelty Free</span><span>✦ Sustainable Packaging</span><span>✦ Made in Austria</span><span>✦ Vegan Certified</span>
+    <span>✦ Free from Parabens</span><span>✦ Alpine Botanicals</span><span>✦ Dermatologist Tested</span><span>✦ Cruelty Free</span><span>✦ Sustainable Packaging</span><span>✦ Made in Austria</span><span>✦ Vegan Certified</span>
+  </div>
+</div>
+
+<!-- FEATURED CATEGORIES -->
+<section class="categories-section" id="collections">
+  <div class="section-header">
+    <div class="section-label reveal">Collections</div>
+    <h2 class="section-title reveal">Curated for Every<br>Skin Concern</h2>
+  </div>
+  <div class="categories-grid">
+    <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1552693673-1bf958298935?w=800&q=80&auto=format&fit=crop')">
+      <div class="cat-overlay"></div>
+      <div class="cat-content"><span class="cat-badge">Bestseller</span><h3>Anti-Aging</h3><p>Alpine retinol complex</p><a href="#products" class="cat-link">Explore →</a></div>
+    </div>
+    <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=80&auto=format&fit=crop')">
+      <div class="cat-overlay"></div>
+      <div class="cat-content"><span class="cat-badge">New Arrivals</span><h3>Hydration</h3><p>Glacier water hyaluronic</p><a href="#products" class="cat-link">Explore →</a></div>
+    </div>
+    <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80&auto=format&fit=crop')">
+      <div class="cat-overlay"></div>
+      <div class="cat-content"><span class="cat-badge">Limited Edition</span><h3>Brightening</h3><p>Vitamin C botanicals</p><a href="#products" class="cat-link">Explore →</a></div>
+    </div>
+    <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=800&q=80&auto=format&fit=crop')">
+      <div class="cat-overlay"></div>
+      <div class="cat-content"><span class="cat-badge">Essentials</span><h3>Sensitive Skin</h3><p>Calming gentle formulas</p><a href="#products" class="cat-link">Explore →</a></div>
+    </div>
+  </div>
+  <!-- Scroll indicator dots (visible on mobile) -->
+  <div class="cat-scroll-dots" id="catScrollDots">
+    <div class="cat-scroll-dot active"></div>
+    <div class="cat-scroll-dot"></div>
+    <div class="cat-scroll-dot"></div>
+    <div class="cat-scroll-dot"></div>
+  </div>
+</section>
+
+<!-- PRODUCTS GRID -->
+<section class="products-section" id="products">
+  <div class="products-header reveal">
+    <div>
+      <div class="section-label">Our Products</div>
+      <h2 class="section-title">Signature Collection</h2>
+    </div>
+    <div class="products-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="anti-aging">Anti-Aging</button>
+      <button class="filter-btn" data-filter="hydration">Hydration</button>
+      <button class="filter-btn" data-filter="brightening">Brightening</button>
+      <button class="filter-btn" data-filter="sensitive">Sensitive</button>
+    </div>
+  </div>
+  <div class="products-grid" id="productsGrid">
+
+    <div class="product-card reveal" data-category="anti-aging">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1619451334792-150fd785ee74?w=500&q=80&auto=format&fit=crop" alt="Lumière Sérum" loading="lazy"/>
+        <span class="product-badge">Best Seller</span>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Lumière Sérum" data-price="89" data-variant="30ml · Anti-Aging">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(218)</span></div>
+      <div class="product-category">Anti-Aging</div>
+      <div class="product-name">Lumière Sérum</div>
+      <div class="product-desc">Alpine retinol + peptide complex for visibly younger skin</div>
+      <div class="product-price">$89.00 <s class="old-price">$110.00</s></div>
+    </div>
+
+    <div class="product-card reveal" data-category="hydration">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=500&q=80&auto=format&fit=crop" alt="Velvet Crème" loading="lazy"/>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Velvet Crème" data-price="64" data-variant="50ml · Moisturizing">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(174)</span></div>
+      <div class="product-category">Hydration</div>
+      <div class="product-name">Velvet Crème</div>
+      <div class="product-desc">24-hour moisture barrier with glacier hyaluronic acid</div>
+      <div class="product-price">$64.00</div>
+    </div>
+
+    <div class="product-card reveal" data-category="brightening">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80&auto=format&fit=crop" alt="Radiance Oil" loading="lazy"/>
+        <span class="product-badge">New</span>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Radiance Oil" data-price="72" data-variant="30ml · Brightening">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★☆ <span class="review-count">(96)</span></div>
+      <div class="product-category">Brightening</div>
+      <div class="product-name">Radiance Oil</div>
+      <div class="product-desc">Rosehip &amp; vitamin C botanical face oil for luminous glow</div>
+      <div class="product-price">$72.00</div>
+    </div>
+
+    <div class="product-card reveal" data-category="sensitive">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80&auto=format&fit=crop" alt="Calm Balm" loading="lazy"/>
+        <span class="product-badge sale-badge">Sale</span>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Calm Balm" data-price="48" data-variant="60ml · Sensitive">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(143)</span></div>
+      <div class="product-category">Sensitive</div>
+      <div class="product-name">Calm Balm</div>
+      <div class="product-desc">Ultra-soothing balm for reactive and sensitive skin types</div>
+      <div class="product-price">$48.00 <s class="old-price">$58.00</s></div>
+    </div>
+
+    <div class="product-card reveal" data-category="anti-aging">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?w=500&q=80&auto=format&fit=crop" alt="Eye Élixir" loading="lazy"/>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Eye Élixir" data-price="95" data-variant="15ml · Eye Care">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(87)</span></div>
+      <div class="product-category">Anti-Aging</div>
+      <div class="product-name">Eye Élixir</div>
+      <div class="product-desc">Advanced under-eye treatment for dark circles &amp; puffiness</div>
+      <div class="product-price">$95.00</div>
+    </div>
+
+    <div class="product-card reveal" data-category="hydration">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1617922001439-4a2e6562f328?w=500&q=80&auto=format&fit=crop" alt="Aqua Mist" loading="lazy"/>
+        <span class="product-badge">Fan Fav</span>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Aqua Mist" data-price="38" data-variant="100ml · Hydrating Mist">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(201)</span></div>
+      <div class="product-category">Hydration</div>
+      <div class="product-name">Aqua Mist</div>
+      <div class="product-desc">Refreshing alpine water mist with hyaluronic &amp; ceramides</div>
+      <div class="product-price">$38.00</div>
+    </div>
+
+
+    <div class="product-card reveal" data-category="anti-aging">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=500&q=80&auto=format&fit=crop" alt="Night Ritual Crème" loading="lazy"/>
+        <span class="product-badge">Limited</span>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Night Ritual Crème" data-price="118" data-variant="50ml · Night Treatment">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(129)</span></div>
+      <div class="product-category">Anti-Aging</div>
+      <div class="product-name">Night Ritual Crème</div>
+      <div class="product-desc">Intensive overnight renewal with 12 active alpine extracts</div>
+      <div class="product-price">$118.00</div>
+    </div>
+
+    <div class="product-card reveal" data-category="sensitive">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&q=80&auto=format&fit=crop" alt="Pure Cleanse" loading="lazy"/>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Pure Cleanse" data-price="42" data-variant="150ml · Gentle Cleanser">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(188)</span></div>
+      <div class="product-category">Sensitive</div>
+      <div class="product-name">Pure Cleanse</div>
+      <div class="product-desc">Gentle micellar cleanser for all skin types, fragrance-free</div>
+      <div class="product-price">$42.00</div>
+    </div>
+
+    <div class="product-card reveal" data-category="hydration">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?w=500&q=80&auto=format&fit=crop" alt="Toning Essence" loading="lazy"/>
+        <button class="wishlist-btn">♡</button>
+        <button class="quick-add" data-name="Toning Essence" data-price="56" data-variant="120ml · Essence">Add to Cart</button>
+      </div>
+      <div class="product-stars">★★★★★ <span class="review-count">(77)</span></div>
+      <div class="product-category">Hydration</div>
+      <div class="product-name">Toning Essence</div>
+      <div class="product-desc">Balancing toner-essence hybrid with fermented alpine herbs</div>
+      <div class="product-price">$56.00</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+  <div class="about-inner">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <div class="section-label">Our Philosophy</div>
+        <h2 class="section-title">Where Alpine Nature<br>Meets Luxury Science</h2>
+        <p class="about-para">Born in the Austrian highlands, Oblic believes in formulas that honour both the skin and the environment. Every ingredient is ethically sourced, every bottle thoughtfully crafted.</p>
+        <a href="#" class="btn-primary">Discover Our Story <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">12+</span><span class="stat-lbl">Years Research</span></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-lbl">Natural Ingredients</span></div>
+          <div class="stat"><span class="stat-num">40K+</span><span class="stat-lbl">Happy Customers</span></div>
+          <div class="stat"><span class="stat-num">0</span><span class="stat-lbl">Harmful Chemicals</span></div>
+        </div>
+      </div>
+      <div class="about-images reveal">
+        <div class="about-img-main" style="background-image:url('https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=800&q=80&auto=format&fit=crop')"></div>
+        <div class="about-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg>
+          <span>Certified<br>Organic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="testimonials-inner">
+    <div class="section-label">Reviews</div>
+    <h2 class="section-title reveal">What Our Clients Say</h2>
+    <div class="testimonial-slider">
+      <div class="t-track">
+        <div class="t-item">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"The Lumière Sérum has completely transformed my skin. After three weeks, my fine lines are visibly reduced and my complexion glows. Oblic is genuinely unlike anything I've tried before."</p>
+          <div class="t-author"><strong>Sophia M.</strong><span>Vienna, Austria</span></div>
+        </div>
+        <div class="t-item">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"As someone with sensitive skin, finding the right products has always been a challenge. Oblic's Calm Balm is the first product that has never caused irritation — and my skin is the softest it's ever been."</p>
+          <div class="t-author"><strong>Isabella K.</strong><span>Munich, Germany</span></div>
+        </div>
+        <div class="t-item">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"The attention to detail in every Oblic product is extraordinary. The Velvet Crème has become my daily essential — the scent, the texture, the results. Pure luxury."</p>
+          <div class="t-author"><strong>Clara B.</strong><span>Zürich, Switzerland</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="t-dots"><button class="t-dot active"></button><button class="t-dot"></button><button class="t-dot"></button></div>
+  </div>
+</section>
+
+<div id="blog"></div>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip" id="body">
+  <div class="trust-grid">
+    <div class="trust-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><div><strong>Free Shipping</strong><span>On orders over $75</span></div></div>
+    <div class="trust-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><div><strong>Easy Returns</strong><span>30-day return policy</span></div></div>
+    <div class="trust-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><div><strong>Secure Payment</strong><span>256-bit SSL encryption</span></div></div>
+    <div class="trust-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div><strong>Authentic Products</strong><span>Lab-certified formula</span></div></div>
+  </div>
+  <div class="payment-logos">
+    <svg viewBox="0 0 50 30" width="50"><rect width="50" height="30" rx="4" fill="#1a1f71"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="10" font-weight="bold" font-family="Arial">VISA</text></svg>
+    <svg viewBox="0 0 50 30" width="50"><rect width="50" height="30" rx="4" fill="#252525"/><circle cx="20" cy="15" r="9" fill="#eb001b" opacity="0.9"/><circle cx="30" cy="15" r="9" fill="#f79e1b" opacity="0.9"/></svg>
+    <svg viewBox="0 0 50 30" width="50"><rect width="50" height="30" rx="4" fill="#003087"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Arial">PayPal</text></svg>
+    <svg viewBox="0 0 50 30" width="50"><rect width="50" height="30" rx="4" fill="#000"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="8" font-family="Arial">Apple Pay</text></svg>
+    <svg viewBox="0 0 50 30" width="50"><rect width="50" height="30" rx="4" fill="#4285f4"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="9" font-family="Arial">G Pay</text></svg>
+    <svg viewBox="0 0 50 30" width="50"><rect width="50" height="30" rx="4" fill="#ffb3c7"/><text x="25" y="19" text-anchor="middle" fill="#1d1d1d" font-size="9" font-weight="bold" font-family="Arial">Klarna</text></svg>
+    <svg viewBox="0 0 50 30" width="50"><rect width="50" height="30" rx="4" fill="#635BFF"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="9" font-family="Arial">Stripe</text></svg>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <div class="section-label">Stay Connected</div>
+    <h2 class="section-title reveal">Exclusive Offers &amp;<br>Skin Wisdom</h2>
+    <p class="reveal">Join the Oblic community for early access, exclusive discounts &amp; expert skincare advice.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" class="nl-input" placeholder="Your email address" required />
+      <button type="submit" class="nl-btn">Subscribe</button>
+    </form>
+    <small>By subscribing you agree to our Privacy Policy. Unsubscribe anytime.</small>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-grid-new">
+
+      <!-- Column 1: ABOUT -->
+      <div class="footer-col-new">
+        <div class="footer-col-title-new">ABOUT</div>
+        <a href="#">Why Oblic</a>
+        <a href="#">About Our Ingredients</a>
+        <a href="#">Our Awards &amp; Certifications</a>
+        <a href="#">The Oblic Research Lab</a>
+        <a href="#">Sustainability</a>
+      </div>
+
+      <!-- Column 2: IMPORTANT LINKS -->
+      <div class="footer-col-new">
+        <div class="footer-col-title-new">IMPORTANT LINKS</div>
+        <a href="#">Ingredient Glossary</a>
+        <a href="#">Contact</a>
+        <a href="#">Blog</a>
+        <a href="#">Trade Inquiry</a>
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#" class="footer-highlight-link">Return and Exchanges</a>
+      </div>
+
+      <!-- Column 3: LET'S CONNECT -->
+      <div class="footer-col-new footer-connect">
+        <div class="footer-col-title-new">LET'S CONNECT</div>
+        <p class="footer-connect-text">Follow us on our Social Media Channels.</p>
+        <div class="footer-social-row">
+          <a href="#" class="footer-social-circle" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer-social-circle" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" class="footer-social-circle" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar: payment logos + copyright -->
+    <div class="footer-bottom-new">
+      <div class="footer-pay-row">
+        <!-- American Express -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#006FCF"/><text x="30" y="22" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Arial">AMEX</text></svg>
+        <!-- Apple Pay -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#000"/><text x="30" y="22" text-anchor="middle" fill="white" font-size="8" font-family="Arial">Apple Pay</text></svg>
+        <!-- Google Pay -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#fff" stroke="#e0e0e0"/><text x="30" y="22" text-anchor="middle" fill="#333" font-size="9" font-family="Arial">G Pay</text></svg>
+        <!-- Mastercard -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#252525"/><circle cx="24" cy="18" r="11" fill="#eb001b" opacity="0.95"/><circle cx="36" cy="18" r="11" fill="#f79e1b" opacity="0.95"/></svg>
+        <!-- PayPal -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#003087"/><text x="30" y="22" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Arial">PayPal</text></svg>
+        <!-- Shop Pay -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#5a31f4"/><text x="30" y="22" text-anchor="middle" fill="white" font-size="8" font-family="Arial">Shop Pay</text></svg>
+        <!-- Visa -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#1a1f71"/><text x="30" y="22" text-anchor="middle" fill="white" font-size="12" font-weight="bold" font-family="Arial">VISA</text></svg>
+        <!-- Klarna -->
+        <svg viewBox="0 0 60 36" width="42" height="26"><rect width="60" height="36" rx="4" fill="#ffb3c7"/><text x="30" y="22" text-anchor="middle" fill="#1d1d1d" font-size="9" font-weight="bold" font-family="Arial">Klarna</text></svg>
+      </div>
+      <div class="footer-copy">© 2026, Oblic Cosmetics. Site developed with care. 🇦🇹</div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3>Your Cart <span id="cartHeadCount"></span></h3>
+    <button id="cartClose" class="drawer-close">×</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot">
+    <div class="cart-subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+    <div class="cart-sub-note">Shipping &amp; taxes calculated at checkout</div>
+    <button class="btn-checkout" id="checkoutBtn">Proceed to Checkout</button>
+    <button class="btn-continue" id="continueBtn">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- SEARCH MODAL -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-modal">
+    <button class="search-close" id="searchClose">×</button>
+    <div class="search-box">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off" />
+    </div>
+    <div class="search-suggestions">
+      <div class="search-suggest-label">Popular Searches</div>
+      <div class="search-tags">
+        <button class="search-tag" onclick="doSearch('Sérum')">Sérum</button>
+        <button class="search-tag" onclick="doSearch('Crème')">Crème</button>
+        <button class="search-tag" onclick="doSearch('Anti-Aging')">Anti-Aging</button>
+        <button class="search-tag" onclick="doSearch('Hydration')">Hydration</button>
+        <button class="search-tag" onclick="doSearch('Brightening')">Brightening</button>
+        <button class="search-tag" onclick="doSearch('Oil')">Oil</button>
+      </div>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<!-- LOGIN / SIGNUP MODAL -->
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-modal">
+    <button class="auth-close" id="authClose">×</button>
+    <div class="auth-logo">
+      <svg viewBox="0 0 220 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:180px;height:44px;display:block;margin:0 auto;">
+        <circle cx="26" cy="26" r="19" fill="none" stroke="#b8935a" stroke-width="1"/>
+        <circle cx="26" cy="26" r="15.5" fill="none" stroke="#b8935a" stroke-width="0.4" stroke-dasharray="1.5 2.5"/>
+        <ellipse cx="26" cy="26" rx="6" ry="11" fill="none" stroke="#b8935a" stroke-width="1.2"/>
+        <line x1="26" y1="15" x2="26" y2="37" stroke="#b8935a" stroke-width="0.7"/>
+        <circle cx="26" cy="7.2" r="1.2" fill="#b8935a"/>
+        <circle cx="26" cy="44.8" r="1.2" fill="#b8935a"/>
+        <circle cx="7.2" cy="26" r="1.2" fill="#b8935a"/>
+        <circle cx="44.8" cy="26" r="1.2" fill="#b8935a"/>
+        <text x="58" y="23" font-family="Cormorant Garamond, Georgia, serif" font-size="21" font-weight="600" letter-spacing="4" fill="#1a1612">OBLIC</text>
+        <line x1="59" y1="29" x2="200" y2="29" stroke="#b8935a" stroke-width="0.6" opacity="0.6"/>
+        <text x="59" y="40" font-family="Jost, sans-serif" font-size="7.5" font-weight="300" letter-spacing="5" fill="#7a7268">COSMETICS</text>
+      </svg>
+    </div>
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="tabLogin" onclick="switchAuthTab('login')">Login</button>
+      <button class="auth-tab" id="tabSignup" onclick="switchAuthTab('signup')">Sign Up</button>
+    </div>
+
+    <!-- Login Form -->
+    <div id="loginForm">
+      <div class="auth-welcome">Welcome back</div>
+      <div class="auth-field">
+        <label>Email Address</label>
+        <input type="email" placeholder="anna@email.com" id="loginEmail"/>
+      </div>
+      <div class="auth-field">
+        <label>Password</label>
+        <input type="password" placeholder="••••••••" id="loginPassword"/>
+        <a href="#" class="auth-forgot">Forgot password?</a>
+      </div>
+      <button class="auth-btn" id="loginBtn">Login to My Account</button>
+      <div class="auth-divider"><span>or continue with</span></div>
+      <div class="auth-social-btns">
+        <button class="auth-social-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          Continue with Google
+        </button>
+      </div>
+      <div class="auth-switch">Don't have an account? <button onclick="switchAuthTab('signup')">Sign Up Free</button></div>
+    </div>
+
+    <!-- Signup Form -->
+    <div id="signupForm" style="display:none">
+      <div class="auth-welcome">Create your account</div>
+      <div class="auth-row-2">
+        <div class="auth-field"><label>First Name</label><input type="text" placeholder="Anna"/></div>
+        <div class="auth-field"><label>Last Name</label><input type="text" placeholder="Müller"/></div>
+      </div>
+      <div class="auth-field"><label>Email Address</label><input type="email" placeholder="anna@email.com"/></div>
+      <div class="auth-field">
+        <label>Password</label>
+        <input type="password" placeholder="Min. 8 characters"/>
+      </div>
+      <div class="auth-field"><label>Confirm Password</label><input type="password" placeholder="Repeat password"/></div>
+      <div class="auth-check">
+        <input type="checkbox" id="authAgree"/>
+        <label for="authAgree">I agree to the <a href="#">Terms &amp; Privacy Policy</a></label>
+      </div>
+      <button class="auth-btn" id="signupBtn">Create Account</button>
+      <div class="auth-switch">Already have an account? <button onclick="switchAuthTab('login')">Login</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="checkoutModal">
+    <button class="modal-close" id="modalClose">×</button>
+    <div class="modal-body">
+      <div class="modal-left">
+        <div class="modal-logo">Oblic<span>.</span></div>
+        <h3>Order Summary</h3>
+        <div class="order-items" id="modalItems"></div>
+        <div class="order-divider"></div>
+        <div class="order-row"><span>Shipping</span><span>$8.50</span></div>
+        <div class="order-row total-row"><span><strong>Total</strong></span><span><strong id="modalTotal">$0.00</strong></span></div>
+        <h3 style="margin-top:28px;">Shipping Details</h3>
+        <div class="form-row-2">
+          <div class="form-field"><label>Full Name</label><input type="text" placeholder="Anna Müller"/></div>
+          <div class="form-field"><label>Email</label><input type="email" placeholder="anna@email.com"/></div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-field"><label>Phone</label><input type="tel" placeholder="+43 123 456789"/></div>
+          <div class="form-field"><label>Country</label><select><option>Austria</option><option>Germany</option><option>Switzerland</option><option>France</option><option>Other</option></select></div>
+        </div>
+        <div class="form-field"><label>Address</label><input type="text" placeholder="Kärntner Straße 28"/></div>
+        <div class="form-row-2">
+          <div class="form-field"><label>City</label><input type="text" placeholder="Vienna"/></div>
+          <div class="form-field"><label>Postal Code</label><input type="text" placeholder="1010"/></div>
+        </div>
+      </div>
+      <div class="modal-right">
+        <h3>Payment Method</h3>
+        <div class="pay-tabs">
+          <button class="pay-tab active" data-type="card"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>Card</button>
+          <button class="pay-tab" data-type="paypal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 11C4.79 11 3 9.21 3 7s1.79-4 4-4h8c2.76 0 5 2.24 5 5s-2.24 5-5 5H9l-2 6H5l2-8z"/></svg>PayPal</button>
+          <button class="pay-tab" data-type="applepay"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>Apple Pay</button>
+          <button class="pay-tab" data-type="klarna"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Klarna</button>
+        </div>
+        <div id="payCardFields">
+          <div class="card-logos">
+            <svg viewBox="0 0 50 30" width="42"><rect width="50" height="30" rx="4" fill="#1a1f71"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="10" font-weight="bold" font-family="Arial">VISA</text></svg>
+            <svg viewBox="0 0 50 30" width="42"><rect width="50" height="30" rx="4" fill="#252525"/><circle cx="20" cy="15" r="9" fill="#eb001b" opacity="0.9"/><circle cx="30" cy="15" r="9" fill="#f79e1b" opacity="0.9"/></svg>
+            <svg viewBox="0 0 50 30" width="42"><rect width="50" height="30" rx="4" fill="#006FCF"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="8" font-family="Arial">AMEX</text></svg>
+          </div>
+          <div class="form-field"><label>Card Number</label><input type="text" placeholder="1234 5678 9012 3456" maxlength="19" id="cardNum"/></div>
+          <div class="form-row-2">
+            <div class="form-field"><label>Expiry</label><input type="text" placeholder="MM / YY" maxlength="7" id="cardExp"/></div>
+            <div class="form-field"><label>CVV</label><input type="text" placeholder="•••" maxlength="4" id="cardCvv"/></div>
+          </div>
+          <div class="form-field"><label>Cardholder Name</label><input type="text" placeholder="Anna Müller"/></div>
+        </div>
+        <div id="payPaypalInfo" style="display:none" class="pay-alt-info"><svg viewBox="0 0 50 30" width="70"><rect width="50" height="30" rx="4" fill="#003087"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Arial">PayPal</text></svg><p>You'll be securely redirected to PayPal to complete your payment.</p></div>
+        <div id="payAppleInfo" style="display:none" class="pay-alt-info"><svg viewBox="0 0 50 30" width="70"><rect width="50" height="30" rx="4" fill="#000"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="8" font-family="Arial">Apple Pay</text></svg><p>Complete your purchase with Face ID or Touch ID via Apple Pay.</p></div>
+        <div id="payKlarnaInfo" style="display:none" class="pay-alt-info"><svg viewBox="0 0 50 30" width="70"><rect width="50" height="30" rx="4" fill="#ffb3c7"/><text x="25" y="19" text-anchor="middle" fill="#1d1d1d" font-size="9" font-weight="bold" font-family="Arial">Klarna</text></svg><p>Pay in 3 interest-free instalments. Redirected to Klarna.</p></div>
+        <div class="secure-note"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>256-bit SSL secured · Your data is fully protected</div>
+        <button class="pay-now-btn" id="payNowBtn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Complete Payment</button>
+        <div class="modal-footer-pay">
+          <svg viewBox="0 0 50 30" width="36"><rect width="50" height="30" rx="4" fill="#1a1f71"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="10" font-weight="bold" font-family="Arial">VISA</text></svg>
+          <svg viewBox="0 0 50 30" width="36"><rect width="50" height="30" rx="4" fill="#252525"/><circle cx="20" cy="15" r="9" fill="#eb001b" opacity="0.9"/><circle cx="30" cy="15" r="9" fill="#f79e1b" opacity="0.9"/></svg>
+          <svg viewBox="0 0 50 30" width="36"><rect width="50" height="30" rx="4" fill="#003087"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Arial">PayPal</text></svg>
+          <svg viewBox="0 0 50 30" width="36"><rect width="50" height="30" rx="4" fill="#635BFF"/><text x="25" y="19" text-anchor="middle" fill="white" font-size="9" font-family="Arial">Stripe</text></svg>
+          <svg viewBox="0 0 50 30" width="36"><rect width="50" height="30" rx="4" fill="#ffb3c7"/><text x="25" y="19" text-anchor="middle" fill="#1d1d1d" font-size="9" font-weight="bold" font-family="Arial">Klarna</text></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
